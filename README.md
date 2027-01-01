@@ -37,8 +37,8 @@ npm test
 npm run build
 ```
 
-GitHub Actions runs type checking and tests on pull requests and pushes to
-`main`.
+GitHub Actions runs type checking and tests on pull requests to `main` and on
+pushes to any branch.
 
 ## Current scope
 
